@@ -361,37 +361,31 @@
 
   function homeTemplate(){
     return (
-      '<section class="stage" id="st">' +
-        '<div class="fold f1"></div><div class="fold f2"></div>' +
-
-        '<div class="blob" data-f="0" style="--x:57%;--y:2%;--s:27cqw;--px:52%;--py:4%;--ps:42cqw;--ar:1/0.82;--b:22px;--d:.2s;--r:52% 48% 46% 54%/58% 52% 48% 42%"><i></i><b>AR / VR worlds</b></div>' +
-        '<div class="blob" data-f="1" style="--x:3%;--y:52%;--s:15cqw;--px:3%;--py:34%;--ps:26cqw;--ar:1/0.85;--b:16px;--d:.6s;--r:58% 42% 50% 50%/55% 45% 55% 45%"><i></i><b>UI / UX</b></div>' +
-        '<div class="blob" data-f="2" style="--x:23%;--y:47%;--s:10cqw;--px:33%;--py:37%;--ps:17cqw;--b:12px;--d:.9s;--r:50% 50% 46% 54%/60% 56% 44% 40%"><i></i><b>tiny games</b></div>' +
-        '<div class="blob" data-f="3" style="--x:31%;--y:37%;--s:6cqw;--px:46%;--py:32%;--ps:10cqw;--b:9px;--d:1.1s;--r:60% 40% 50% 50%"><i></i><b>creative code</b></div>' +
-        '<div class="blob" data-f="4" style="--x:33%;--y:62%;--s:6cqw;--px:40%;--py:46%;--ps:11cqw;--ar:1/0.8;--b:8px;--d:1.3s;--r:55% 45% 52% 48%/50% 50% 50% 50%"><i></i><b>installations</b></div>' +
-        '<div class="blob half" data-f="5" style="--x:46%;--y:71%;--s:5cqw;--px:58%;--py:48%;--ps:9cqw;--ar:.8/1;--b:5px;--d:1.5s"><i></i><b>physical things</b></div>' +
-        '<div class="blob" data-f="6" style="--x:88%;--y:57%;--s:7cqw;--px:84%;--py:50%;--ps:10cqw;--b:10px;--d:1.7s;--r:48% 52% 60% 40%/50% 46% 54% 50%"><i></i><b>play, always</b></div>' +
-
-        '<span class="lw a rv w1" style="--x:9%;--y:32.5%;--px:6%;--py:25%;--d:1.2s">people</span>' +
-        '<span class="pl a rv" style="--x:12.6%;--y:36.4%;--px:27%;--py:27%;--d:1.3s;translate:-50% -50%"></span>' +
-        '<span class="lw a rv" style="--x:18%;--y:35.2%;--px:35%;--py:26.3%;--d:1.35s;pointer-events:none">to</span>' +
-        '<span class="lw a rv w2" style="--x:4.5%;--y:40%;--px:6%;--py:29%;--d:1.4s">things</span>' +
-
-        '<div class="hi a rv" style="--x:52%;--y:24%;--px:56%;--py:17%;--d:1.5s"><span>Somewhere between</span><span>logic and</span><b>imagination.</b></div>' +
-
-        '<div class="cred a rv" style="--x:52%;--y:48%;--px:54%;--py:36%;--d:1.9s">Ishika Bhansali — Interaction Design<br>Portfolio 2026</div>' +
-
-        '<div class="ph a rv" id="ph" style="--x:52%;--y:60%;--px:6%;--py:55%;--d:2.1s">' +
-          [1,2,3,4,5,6].map(function(n){ return '<img class="slide' + (n === 1 ? ' on' : '') + '" src="frame-food-' + n + '.webp" alt="Food photo ' + n + '">'; }).join('') +
+      '<section class="hero">' +
+        '<canvas class="hero-dots-canvas" id="heroDotsCanvas" aria-hidden="true"></canvas>' +
+        '<div class="hero-main">' +
+          '<div class="hero-left" aria-hidden="true">' +
+            '<div class="hero-figure">' +
+              '<img class="fig-idle" src="hero-idle.png" alt=""><img class="fig-hi" src="hero-wave.png" alt="">' +
+            '</div>' +
+          '</div>' +
+          '<div class="hero-text">' +
+            '<div class="hero-title-wrap">' +
+              '<h1 class="hero-title"><span class="hero-word" id="heroWord"><span>Interaction</span></span><br>Designer</h1>' +
+              '<svg class="hero-squig" viewBox="0 0 170 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 20c20-8 30-8 44-2s30 4 44-2c14-5 30-5 42-2 8 2 18 0 30-6"/></svg>' +
+              '<svg class="hero-smile" viewBox="0 0 110 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">' +
+                '<circle cx="42" cy="46" r="26"/><path d="M32 40v2M52 40v2"/><path d="M31 52c6 7 16 7 22 0"/>' +
+                '<path d="M76 24l8-12M84 34l16-6M88 46l14 0"/>' +
+              '</svg>' +
+            '</div>' +
+            '<p class="hero-lede">Hello, I’m Ishika. My mind wanders between how things work, why people do what they do, and what could happen if we tried something new.</p>' +
+          '</div>' +
         '</div>' +
-
-        '<p class="nt a rv" style="--x:4%;--y:85%;--px:6%;--py:84%;--d:2.4s">est. 2023 · interaction designer</p>' +
-        '<p class="nt a rv" style="--x:24%;--y:79%;--px:52%;--py:86%;--d:2.6s">drag the shapes around</p>' +
-        '<p class="nt a rv" style="--x:40%;--y:89%;--px:6%;--py:92%;--d:2.8s">Made of maybes.</p>' +
-        '<a class="nt a rv" href="#/contact" style="--x:86%;--y:86%;--px:66%;--py:92%;--d:3s">say hi ↗</a>' +
-        '<div class="nav rv" style="--d:2.8s"><button id="snd" type="button">sound off</button></div>' +
-      '</section>' +
-      '<div class="cur" id="cur"><em></em></div>'
+        '<div class="hero-tags">' +
+          '<p class="ht-cap">I design things that</p>' +
+          '<div class="ht-row"><span class="ht-line" aria-hidden="true"></span><span class="ht-word" data-fx="move">move</span><i aria-hidden="true">/</i><span class="ht-word" data-fx="react">react</span><i aria-hidden="true">/</i><span class="ht-word" data-fx="surprise">surprise</span><span class="ht-line" aria-hidden="true"></span></div>' +
+        '</div>' +
+      '</section>'
     );
   }
 
@@ -444,108 +438,88 @@
   ];
 
   function aboutTemplate(){
-    var hero = (
-      '<div class="ab-hero">' +
-        '<div class="ab-intro">' +
-          '<p class="ab-bio tilt">I’m Ishika, an Interaction Design student exploring the relationship between people, technology, and experiences. My work moves between UI/UX, immersive experiences, creative technology, and physical interactions. I’m interested in creating experiences that feel intuitive, playful, and a little unexpected.</p>' +
-          '<div class="ab-contact tilt">' +
-            '<div class="ab-contact-label">contact</div>' +
-            '<a href="tel:+916377643638">+91 63776 43638</a>' +
+    function tag(t){ return '<span class="ab4-tag">' + t + '</span>'; }
+    function entry(date, title, place){
+      return '<div class="ab4-entry"><span class="ab4-date">' + date + '</span><strong>' + title + '</strong><span class="ab4-place">' + place + '</span></div>';
+    }
+    var spark = '<svg class="ab4-spark" viewBox="0 0 96 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M14 1c1 8 5 12 12 13-7 1-11 5-12 13-1-8-5-12-12-13 7-1 11-5 12-13zM48 1c1 8 5 12 12 13-7 1-11 5-12 13-1-8-5-12-12-13 7-1 11-5 12-13zM82 1c1 8 5 12 12 13-7 1-11 5-12 13-1-8-5-12-12-13 7-1 11-5 12-13z"/></svg>';
+
+    var header = (
+      '<header class="ab4-head">' +
+        '<div class="ab4-title">' +
+          '<h1 class="ab4-name tilt"><span>Ishika</span><span>Bhansali</span></h1>' +
+          '<p class="ab4-quote">“Still learning. Still experimenting. Always making.”</p>' +
+        '</div>' +
+        '<aside class="ab4-side">' +
+          '<p class="ab4-role">Interaction Designer<br>Student</p>' +
+          '<div class="ab4-contact">' + tag("Contact") +
+            '<a href="tel:+916377643638">Phone – +91 63776 43638</a>' +
             '<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ishikabhansali7@gmail.com" target="_blank" rel="noopener">ishikabhansali7@gmail.com</a>' +
+            '<a href="https://www.linkedin.com/in/ishika-bhansali-7b424b262" target="_blank" rel="noopener">linkedin.com/in/ishika-bhansali</a>' +
           '</div>' +
-          '<div class="ab-tools-row tilt">' +
-            '<span>tools i know</span>' +
-            '<span class="ab-paren" aria-hidden="true">(</span>' +
-            '<span class="ab-tool-badge" id="toolBadge" title="' + ABOUT_TOOLS[0].name + '"><img src="' + ABOUT_TOOLS[0].logo + '" alt="' + ABOUT_TOOLS[0].name + '"></span>' +
-            '<span class="ab-paren" aria-hidden="true">)</span>' +
-          '</div>' +
-        '</div>' +
-        '<div class="ab-media">' +
-          '<div class="ab-photo-wrap tilt">' +
-            '<div class="ab-photo"><img src="about-photo.jpg" alt="Portrait of Ishika Bhansali"></div>' +
-            '<h2 class="ab-hello">Oh hi!</h2>' +
-          '</div>' +
-        '</div>' +
-      '</div>'
+        '</aside>' +
+      '</header>'
+    );
+
+    var about = (
+      '<section class="ab4-block tilt">' + tag("About Me") +
+        '<p class="ab4-bio">Oh hi! I’m Ishika, an Interaction Design student exploring the relationship between people, technology, and experiences. My work moves between UI/UX, immersive experiences, creative technology, and physical interactions. I’m interested in creating experiences that feel intuitive, playful, and a little unexpected.</p>' +
+      '</section>'
     );
 
     var experiences = [
-      { date: "Dec 2020 – Present", role: "Founder", detail: "Sequence and Beads" },
-      { date: "Mar 2023 – Jun 2023", role: "Graphic Designer", detail: "Vinayak Print O Graphic" },
-      { date: "Apr 2026 – Jun 2026", role: "UI/UX Design Intern", detail: "Calip.io" },
-      { date: "Jun 2026 – Jul 2026", role: "Social Media Marketing Intern", detail: "Digital Darbar" }
+      { date: "Dec 2020 – Present", role: "Founder", place: "Sequence and Beads" },
+      { date: "Mar 2023 – Jun 2023", role: "Graphic Designer", place: "Vinayak Print O Graphic" },
+      { date: "Apr 2026 – Jun 2026", role: "UI/UX Design Intern", place: "Calip.io" },
+      { date: "Jun 2026 – Jul 2026", role: "Social Media Marketing Intern", place: "Digital Darbar" }
     ];
-    var expRows = experiences.map(function(e){
-      return (
-        '<div class="ab-tl-row tilt">' +
-          '<span class="ab-tl-dot" aria-hidden="true"></span>' +
-          '<span class="ab-tl-date">' + e.date + '</span>' +
-          '<span class="ab-tl-title">' + e.role + '</span>' +
-          '<span class="ab-tl-detail">' + e.detail + '</span>' +
-        '</div>'
-      );
-    }).join("");
-
-    var timeline = (
-      '<div class="ab-timeline">' +
-        '<div class="ab-tl-group">' +
-          '<div class="ab-tl-label tilt">education →</div>' +
-          '<div class="ab-tl-rows">' +
-            '<div class="ab-tl-row tilt">' +
-              '<span class="ab-tl-dot" aria-hidden="true"></span>' +
-              '<span class="ab-tl-date">2023 – 2027</span>' +
-              '<span class="ab-tl-title">Bachelor of Design</span>' +
-              '<span class="ab-tl-detail">Major in Interaction Design, Minor in Product Design — Anant National University</span>' +
-            '</div>' +
-          '</div>' +
-        '</div>' +
-        '<div class="ab-tl-group">' +
-          '<div class="ab-tl-label tilt">experience →</div>' +
-          '<div class="ab-tl-rows">' + expRows + '</div>' +
-        '</div>' +
-      '</div>'
+    var experience = (
+      '<section class="ab4-block tilt">' + tag("Work Experience") +
+        experiences.map(function(e){ return entry(e.date, e.role, e.place); }).join("") +
+      '</section>'
     );
 
-    function pillBox(headLabel, items){
-      var pills = items.map(function(p){ return '<span class="ab-pill tilt">' + p + '</span>'; }).join("");
-      return (
-        '<div class="ab-box">' +
-          '<div class="ab-box-head tilt">' + headLabel + '</div>' +
-          '<div class="ab-box-pills">' + pills + '</div>' +
-        '</div>'
-      );
-    }
-
-    var foot = (
-      '<div class="ab-foot">' +
-        pillBox("i like making", [
-          "Digital experiences", "Immersive installations", "AR / VR", "Interactive spaces",
-          "Games", "UI/UX", "Creative coding", "Interface design"
-        ]) +
-        pillBox("skills", [
-          "User research", "Wireframing", "Prototyping", "Interaction design", "Visual design",
-          "Branding", "3D modelling", "AR/VR development", "Physical computing", "Motion & video", "Social media marketing"
-        ]) +
-      '</div>'
+    var photo = (
+      '<figure class="ab4-photo tilt">' +
+        '<img src="about-photo.jpg" alt="Portrait of Ishika Bhansali">' +
+      '</figure>' +
+      '<div class="ab4-orn" aria-hidden="true"><span class="ab4-arrow"></span>' + spark + '</div>'
     );
 
-    // soft blurred shapes + thin crossing lines, echoing the home screen's
-    // blob stage — purely decorative, sits behind the content, no interaction
-    var bg = (
-      '<div class="ab-blobs" aria-hidden="true">' +
-        '<span class="ab-blob b1"></span>' +
-        '<span class="ab-blob b2"></span>' +
-        '<span class="ab-blob b3"></span>' +
-        '<span class="ab-line l1"></span>' +
-        '<span class="ab-line l2"></span>' +
-      '</div>'
+    // one software logo at a time, swapping every couple of seconds (see initAboutTools)
+    var tools = (
+      '<section class="ab4-block tilt">' + tag("Tools I Use") +
+        '<div class="ab4-tools">' +
+          '<span class="ab4-tool-badge" id="toolBadge" title="' + ABOUT_TOOLS[0].name + '"><img src="' + ABOUT_TOOLS[0].logo + '" alt="' + ABOUT_TOOLS[0].name + '"></span>' +
+          '<span class="ab4-tool-name" id="toolName">' + ABOUT_TOOLS[0].name + '</span>' +
+        '</div>' +
+      '</section>'
+    );
+
+    var education = (
+      '<section class="ab4-block tilt">' + tag("Education") +
+        '<div class="ab4-edu"><span class="ab4-date">2023 – 2027</span><div><strong>Bachelor of Design</strong><span class="ab4-place">Major in Interaction Design, Minor in Product Design — Anant National University</span></div></div>' +
+      '</section>'
+    );
+
+    var likes = ["Digital experiences", "Immersive installations", "AR / VR", "Interactive spaces", "Games", "UI/UX", "Creative coding", "Interface design"];
+    var skills = ["User research", "Wireframing", "Prototyping", "Interaction design", "Visual design", "Branding", "3D modelling", "AR/VR development", "Physical computing", "Motion & video", "Social media marketing"];
+    var skillsBlock = (
+      '<section class="ab4-block tilt">' + tag("Skills") +
+        '<p class="ab4-list">' + skills.join(" · ") + '</p>' +
+        '<div class="ab4-tagwrap">' + tag("I Like Making") + '</div>' +
+        '<p class="ab4-list">' + likes.join(" · ") + '</p>' +
+      '</section>'
     );
 
     return twoColShell(
       "about.",
       "Still learning. Still experimenting. Always making.",
       "Open to internships and collaborations.",
-      '<div class="about-wrap">' + bg + hero + timeline + foot + '</div>'
+      '<div class="ab4">' + header +
+        '<div class="ab4-main"><div class="ab4-col">' + about + experience + '</div><div class="ab4-col">' + photo + tools + '</div></div>' +
+        '<div class="ab4-main ab4-low"><div class="ab4-col">' + education + '</div><div class="ab4-col">' + skillsBlock + '</div></div>' +
+      '</div>'
     );
   }
 
@@ -571,62 +545,40 @@
   }
 
   function contactTemplate(){
-    var noteCard = (
-      '<div class="note-card tilt">' +
-        '<div class="note-top">' +
-          '<span class="note-check">✓</span>' +
-        '</div>' +
-        '<h2 class="note-heading">Drop a note <span class="spark">✦</span></h2>' +
-        '<form class="note-form" id="noteForm" novalidate>' +
-          '<div class="note-row">' +
-            '<div class="note-field"><label for="nf-name">- name -</label><input id="nf-name" name="name" type="text" autocomplete="name" maxlength="80" data-bubble="type"></div>' +
-            '<div class="note-field"><label for="nf-email">- email -</label><input id="nf-email" name="email" type="email" autocomplete="email" maxlength="120" required data-bubble="type"></div>' +
-          '</div>' +
-          '<div class="note-row">' +
-            '<div class="note-field"><label for="nf-phone">- phone -</label><input id="nf-phone" name="phone" type="text" autocomplete="tel" maxlength="30" data-bubble="type"></div>' +
-            '<div class="note-field"><label for="nf-company">- company -</label><input id="nf-company" name="company" type="text" autocomplete="organization" maxlength="80" data-bubble="type"></div>' +
-          '</div>' +
-          '<div class="note-field note-field--full"><label for="nf-message">- message -</label><textarea id="nf-message" name="message" rows="4" maxlength="2000" required data-bubble="type"></textarea></div>' +
-          '<input class="note-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-          '<button class="note-send" type="submit" data-bubble="send">Send letter →</button>' +
-          '<p class="note-status" id="noteStatus" role="status" aria-live="polite"></p>' +
-        '</form>' +
+    var form = (
+      '<form class="ct3-form" id="noteForm" novalidate>' +
+        '<div class="ct3-field"><input id="nf-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder=" " data-bubble="type"><label for="nf-name">your name</label></div>' +
+        '<div class="ct3-field"><input id="nf-email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder=" " data-bubble="type"><label for="nf-email">your email</label></div>' +
+        '<div class="ct3-field"><textarea id="nf-message" name="message" rows="3" maxlength="2000" required placeholder=" " data-bubble="type"></textarea><label for="nf-message">what’s on your mind?</label></div>' +
+        '<input class="note-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+        '<div class="ct3-actions"><button class="note-send" type="submit" data-bubble="send">Send it →</button><span class="note-check" title="Turns solid once your note is sent">✓</span></div>' +
+        '<p class="note-status" id="noteStatus" role="status" aria-live="polite"></p>' +
+      '</form>'
+    );
+    var tags = (
+      '<div class="hero-tags ct3-tags">' +
+        '<p class="ht-cap">or find me on</p>' +
+        '<div class="ht-row"><span class="ht-line" aria-hidden="true"></span>' +
+          '<a class="ht-word" data-fx="move" href="https://mail.google.com/mail/?view=cm&fs=1&to=ishikabhansali7@gmail.com" target="_blank" rel="noopener">email</a><i aria-hidden="true">/</i>' +
+          '<a class="ht-word" data-fx="react" href="https://www.linkedin.com/in/ishika-bhansali-7b424b262" target="_blank" rel="noopener">linkedin</a><i aria-hidden="true">/</i>' +
+          '<a class="ht-word" data-fx="surprise" href="https://www.behance.net/ishikabhansali17" target="_blank" rel="noopener">behance</a><i aria-hidden="true">/</i>' +
+          '<button class="ht-word" data-fx="move" id="cvBtn" type="button" data-bubble="download">resume</button>' +
+        '<span class="ht-line" aria-hidden="true"></span></div>' +
       '</div>'
     );
-
-    var links = (
-      '<div class="contact-links">' +
-        '<div class="finder-label">or find me here — drag these</div>' +
-        '<button class="cv-banner tilt" id="cvBtn" type="button" data-bubble="download">' +
-          '<span class="cv-label">- resume -</span>' +
-          '<span class="cv-title">Download resume</span>' +
-          '<span class="cv-arrow">↓</span>' +
-        '</button>' +
-        '<div class="stamp-box">' +
-          '<div class="stamp-card stamp-1 draggable" data-href="https://mail.google.com/mail/?view=cm&fs=1&to=ishikabhansali7@gmail.com" data-bubble="drag">' +
-            '<span class="stamp-index">- 01 -</span>' +
-            '<strong>Email</strong>' +
-            '<a class="stamp-detail" href="https://mail.google.com/mail/?view=cm&fs=1&to=ishikabhansali7@gmail.com" target="_blank" rel="noopener">ishikabhansali7@gmail.com</a>' +
-          '</div>' +
-          '<div class="stamp-card stamp-2 draggable" data-href="https://www.linkedin.com/in/ishika-bhansali-7b424b262" data-bubble="drag">' +
-            '<span class="stamp-index">- 02 -</span>' +
-            '<strong>LinkedIn</strong>' +
-            '<a class="stamp-detail" href="https://www.linkedin.com/in/ishika-bhansali-7b424b262" target="_blank" rel="noopener">linkedin.com/in/ishika-bhansali-7b424b262</a>' +
-          '</div>' +
-          '<div class="stamp-card stamp-3 draggable" data-href="https://www.behance.net/ishikabhansali17" data-bubble="drag">' +
-            '<span class="stamp-index">- 03 -</span>' +
-            '<strong>Behance</strong>' +
-            '<a class="stamp-detail" href="https://www.behance.net/ishikabhansali17" target="_blank" rel="noopener">behance.net/ishikabhansali17</a>' +
-          '</div>' +
-        '</div>' +
-      '</div>'
-    );
-
     return twoColShell(
       "contact.",
       "Got an idea, a project, or just a hello? Let’s make something.",
       "I read every message.",
-      '<div class="contact-layout">' + noteCard + links + '</div>'
+      '<section class="ct3">' +
+        '<canvas class="hero-dots-canvas" id="heroDotsCanvas" aria-hidden="true"></canvas>' +
+        '<div class="ct3-left">' +
+          '<h1 class="ct3-title">Say<br><span class="hero-word" id="ctWord"><span>hello</span></span>.</h1>' +
+          '<p class="ct3-lede">Got an idea, a project, or just a hello? Write me a line. I read every message and I’ll write back.</p>' +
+        '</div>' +
+        '<div class="ct3-right">' + form + '</div>' +
+        tags +
+      '</section>'
     );
   }
 
@@ -1373,6 +1325,7 @@
 
     function updateDOM(){
       if (homeStageCleanup) homeStageCleanup();
+      if (heroDotsCleanup) heroDotsCleanup();
       if (aboutToolsCleanup) aboutToolsCleanup();
       if (window.Playground) window.Playground.destroy();
       clearTimeout(knokiDemoTimer); // the demo's light-cycle loop is about to lose its DOM
@@ -1396,7 +1349,7 @@
       if (routeBase === "/about") { bindPageInteractions(); initAboutTools(); }
       if (routeBase === "/contact") bindPageInteractions();
       if (routeBase === "/playground" && window.Playground) window.Playground.init();
-      if (routeBase === "/") requestAnimationFrame(function(){ requestAnimationFrame(initHomeStage); }); // let the loading screen get its first paint before the blob measuring/rAF setup runs
+      if (routeBase === "/") requestAnimationFrame(function(){ requestAnimationFrame(function(){ initHomeStage(); initHeroDots(); initHeroWord(); }); }); // let the loading screen get its first paint before the blob measuring/rAF setup runs
       bindWorkTiles();
       bindCaseVideos();
       initVerticalCarousels();
@@ -1465,9 +1418,18 @@
     var status = document.getElementById("noteStatus");
     var sendBtn = form.querySelector(".note-send");
     var check = document.querySelector(".note-check");
+    var fig = document.getElementById("ctFig");
     var busy = false;
 
     function say(msg){ status.textContent = msg; }
+
+    // the illustration waves while you are writing, and again once it is sent
+    form.addEventListener("focusin", function(){ if (fig) fig.classList.add("is-hi"); });
+    form.addEventListener("focusout", function(){ if (fig) fig.classList.remove("is-hi"); });
+
+    // the greeting in the title keeps changing, and the landing page's dot web runs behind the page
+    initHeroWord("ctWord", ["hello", "hi", "hey", "namaste", "hola", "bonjour"]);
+    requestAnimationFrame(function(){ requestAnimationFrame(initHeroDots); });
 
     form.addEventListener("submit", function(e){
       e.preventDefault();
@@ -1475,7 +1437,7 @@
 
       var email = form.elements.email.value.trim();
       var message = form.elements.message.value.trim();
-      if (!/^[^s@]+@[^s@]+.[^s@]+$/.test(email)){ say("Please add a valid email so I can reply."); form.elements.email.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ say("Please add a valid email so I can reply."); form.elements.email.focus(); return; }
       if (!message){ say("Write a message first."); form.elements.message.focus(); return; }
       if (form.elements._honey.value) return;
 
@@ -1494,8 +1456,8 @@
         body: JSON.stringify({
           name: form.elements.name.value.trim(),
           email: email,
-          phone: form.elements.phone.value.trim(),
-          company: form.elements.company.value.trim(),
+          phone: "",
+          company: "",
           message: message,
           _subject: "New note from your portfolio",
           _replyto: email,
@@ -1510,13 +1472,14 @@
         try { localStorage.setItem("noteSentAt", String(Date.now())); } catch (err) {}
         form.reset();
         if (check) check.classList.add("is-sent");
+        if (fig){ fig.classList.add("is-hi"); setTimeout(function(){ fig.classList.remove("is-hi"); }, 2200); }
         say("Sent. Thank you, I read every message.");
       }).catch(function(){
         say("Couldn’t send right now. You can email me at ishikabhansali7@gmail.com.");
       }).then(function(){
         busy = false;
         sendBtn.disabled = false;
-        sendBtn.textContent = "Send letter →";
+        sendBtn.textContent = "Send it →";
       });
     });
   }
@@ -1540,6 +1503,8 @@
         var img = badge.querySelector("img");
         img.src = t.logo; img.alt = t.name;
         badge.title = t.name;
+        var cap = document.getElementById("toolName");
+        if (cap) cap.textContent = t.name;
       }, 180);
       setTimeout(function(){
         badge.classList.remove("is-flip");
@@ -2310,6 +2275,43 @@
     };
   }
 
+  // the first word of the hero headline cycles through disciplines while
+  // "Designer" stays put; stops itself once the home page is gone
+  function initHeroWord(id, list){
+    var el = document.getElementById(id || "heroWord");
+    if (!el) return;
+    var words = list || ["Interaction", "UI/UX", "Experience", "Product", "Visual", "XR", "Service"];
+    var i = 0, busy = false;
+    var label = el.firstElementChild;
+    function letters(word){
+      label.innerHTML = word.split("").map(function(ch){ return '<i>' + ch + '</i>'; }).join("");
+      return Array.prototype.slice.call(label.children);
+    }
+    letters(words[0]);
+    // departures-board flip: each letter folds away in turn, then the next word's letters fold in
+    function flipTo(next){
+      busy = true;
+      var out = Array.prototype.slice.call(label.children), DUR = 230, GAP = 45;
+      out.forEach(function(l, k){
+        l.animate([{ transform: "rotateX(0)" }, { transform: "rotateX(90deg)" }], { duration: DUR, delay: k * GAP, easing: "ease-in", fill: "forwards" });
+      });
+      setTimeout(function(){
+        if (!document.body.contains(el)){ busy = false; return; }
+        var inn = letters(next);
+        inn.forEach(function(l, k){
+          l.animate([{ transform: "rotateX(-90deg)" }, { transform: "rotateX(0)" }], { duration: DUR, delay: k * GAP, easing: "ease-out" });
+        });
+        setTimeout(function(){ busy = false; }, DUR + inn.length * GAP);
+      }, DUR + out.length * GAP);
+    }
+    var timer = setInterval(function(){
+      if (!document.body.contains(el)){ clearInterval(timer); return; }
+      if (busy) return;
+      i = (i + 1) % words.length;
+      flipTo(words[i]);
+    }, 2600);
+  }
+
   // scattered dots on the hero background that sketch a wobbly hand-drawn
   // line between any pair caught within CURSOR_RADIUS of the mouse. Dot
   // positions are rolled once (as fractions of the hero box, so they hold
@@ -2318,7 +2320,7 @@
   // list every frame so the wobble keeps animating smoothly in between.
   function initHeroDots(){
     var canvas = document.getElementById("heroDotsCanvas");
-    var hero = canvas && canvas.closest(".hero");
+    var hero = canvas && canvas.closest(".hero, .ct3");
     if (!canvas || !hero) return;
 
     var ctx = canvas.getContext("2d");
